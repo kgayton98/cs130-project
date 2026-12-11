@@ -12,4 +12,3 @@ https://corgis-edu.github.io/corgis/csv/video_games/
 
 - Which video game genres have the highest sales?
 - Do video games with higher rating have longer play times?
-#
